@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>07 学习地图与思维导图</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+            <a class="nav-link" href="mindmap.html">07 学习地图与思维导图</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 07 学习地图与思维导图</div>
+          <section class="info-panel">
+            <span class="eyebrow">07</span>
+            <h1 class="page-title">学习地图与思维导图</h1>
+            <p>这一页不讲细节定义，而是帮你理顺思路：这套内容到底在学什么、顺序是什么、各部分之间怎么连起来，以及目前已经覆盖了哪些知识点。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>一眼看懂学习路径</h2>
+            <div class="mindmap-flow">
+              <div class="flow-row">
+                <div class="flow-card">
+                  <h3>01 起步准备</h3>
+                  <p>先确认环境、账号、练手项目和关键概念名称，解决“能不能开始学”的问题。</p>
+                </div>
+                <div class="flow-card">
+                  <h3>02 Git 基础</h3>
+                  <p>先理解版本管理和协作，不然后面的任务流程和提交动作会断层。</p>
+                </div>
+                <div class="flow-card">
+                  <h3>03 OpenCode 配置</h3>
+                  <p>理解配置文件和权限控制，知道系统为什么允许或拦截某些操作。</p>
+                </div>
+              </div>
+              <div class="flow-arrow">↓ 学习继续往下走 ↓</div>
+              <div class="flow-row">
+                <div class="flow-card">
+                  <h3>04 工具使用</h3>
+                  <p>把“找、读、搜、改、执行”这些动作映射到具体工具。</p>
+                </div>
+                <div class="flow-card">
+                  <h3>05 核心概念</h3>
+                  <p>把 Agent、Context、Workflow、Chatflow、Agent Loop 串成一个认知框架。</p>
+                </div>
+                <div class="flow-card">
+                  <h3>06 最小任务</h3>
+                  <p>把前面所有内容在一次真实练习里串起来，形成最小闭环。</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>知识关系图</h2>
+            <div class="cluster-grid">
+              <div class="cluster">
+                <h3>基础准备层</h3>
+                <ul>
+                  <li>新人起步</li>
+                  <li>GitHub 账号</li>
+                  <li>练手项目</li>
+                  <li>核心概念预热</li>
+                </ul>
+              </div>
+              <div class="cluster">
+                <h3>协作与版本层</h3>
+                <ul>
+                  <li>Git 是版本记录系统</li>
+                  <li>GitHub 是远程协作平台</li>
+                  <li><code>add</code> / <code>commit</code> / <code>push</code> 是提交链路</li>
+                  <li>最小任务最终会落到 Git 变更上</li>
+                </ul>
+              </div>
+              <div class="cluster">
+                <h3>OpenCode 使用层</h3>
+                <ul>
+                  <li>配置文件：<code>opencode.json</code></li>
+                  <li>权限控制：<code>allow</code> / <code>ask</code> / <code>deny</code></li>
+                  <li>工具系统：<code>bash</code>、<code>read</code>、<code>grep</code>、<code>glob</code>、<code>apply_patch</code> 等</li>
+                  <li>工具使用受配置影响</li>
+                </ul>
+              </div>
+              <div class="cluster">
+                <h3>Agent 认知层</h3>
+                <ul>
+                  <li><code>Agent</code> 是执行者</li>
+                  <li><code>Context</code> 是当前可用信息</li>
+                  <li><code>Agent Loop</code> 是工作循环</li>
+                  <li><code>Workflow</code> 和 <code>Chatflow</code> 描述不同推进方式</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>目前这套资料已经覆盖了什么</h2>
+            <div class="summary-grid">
+              <div class="summary-box">
+                <strong>起步准备</strong>
+                <span>知道开始学习前要检查环境、账号、项目和概念准备。</span>
+              </div>
+              <div class="summary-box">
+                <strong>Git 基础</strong>
+                <span>知道本地仓库、远程仓库和最常见命令的基本用途。</span>
+              </div>
+              <div class="summary-box">
+                <strong>配置逻辑</strong>
+                <span>知道 <code>permission</code> 如何影响工具执行。</span>
+              </div>
+              <div class="summary-box">
+                <strong>工具地图</strong>
+                <span>已经补齐主要内置工具，并区分了搜索、读取、修改和执行类工具。</span>
+              </div>
+              <div class="summary-box">
+                <strong>概念框架</strong>
+                <span>已经建立 Agent、Context、Workflow、Chatflow、Agent Loop 的基础关系。</span>
+              </div>
+              <div class="summary-box">
+                <strong>最小闭环</strong>
+                <span>已经用一个任务把找文件、读内容、修改和提交串起来。</span>
+              </div>
+              <div class="summary-box">
+                <strong>分享形态</strong>
+                <span>已经做成可跳转网站，并同步到 GitHub Pages 进行展示。</span>
+              </div>
+              <div class="summary-box">
+                <strong>下一步可补</strong>
+                <span>FAQ、速查表、案例页、概念卡片和更细的实操记录。</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>建议你怎么用这张图</h2>
+            <ul>
+              <li>如果你想知道“先学什么”，看上面的学习路径。</li>
+              <li>如果你想知道“每部分在解决什么问题”，看知识关系图。</li>
+              <li>如果你想知道“目前已经整理到哪一步”，看覆盖总结。</li>
+              <li>如果你要继续补笔记，就优先补还没展开的 FAQ、速查表和案例。</li>
+            </ul>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>
