@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Coding Assistant 万能索引</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div class="page">
+          <section class="hero">
+            <span class="eyebrow">首页导航</span>
+            <h1>AI Coding Assistant 万能索引</h1>
+            <p>
+              面向新伙伴的 OpenCode / Git / Agent 学习与实战导航。这个原型更接近思源笔记的入口页思路：先给路径，再给跳转，再把概念、工具、操作和案例穿成一张可用的知识网。
+            </p>
+            <div class="quick-actions">
+              <a class="button primary" href="newcomer.html">我是新人，从这里开始</a>
+              <a class="button" href="first-task.html">直接看最小任务</a>
+              <a class="button" href="concepts.html">我先看概念</a>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div>
+                <h2>我能解决什么问题</h2>
+                <p>把零散知识整理成可交付、可阅读、可跳转的学习入口。</p>
+              </div>
+            </div>
+            <div class="grid cards-3">
+              <article class="card">
+                <h3>给新人一个起点</h3>
+                <p>不再让新人面对一堆概念和命令无从下手，首页直接给出阅读顺序和任务入口。</p>
+              </article>
+              <article class="card">
+                <h3>把知识点穿起来</h3>
+                <p>从 Git、OpenCode 配置、工具到 Agent 核心概念，形成可以连续跳转的关联结构。</p>
+              </article>
+              <article class="card">
+                <h3>适合直接给别人用</h3>
+                <p>这个原型不是单纯提纲，而是可直接发给别人预览和继续扩展的知识产品雏形。</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div>
+                <h2>新人学习路径</h2>
+                <p>按顺序走，能最快建立最小认知闭环。</p>
+              </div>
+            </div>
+            <div class="grid cards-3">
+              <article class="card soft">
+                <h3><a href="newcomer.html">01 新人起步</a></h3>
+                <p>先确认环境、GitHub、练手项目和核心概念名称都已经具备。</p>
+                <ul class="meta-list">
+                  <li>环境准备</li>
+                  <li>账号准备</li>
+                  <li>概念预习</li>
+                </ul>
+              </article>
+              <article class="card soft">
+                <h3><a href="git-basics.html">02 Git 与 GitHub 基础</a></h3>
+                <p>先搞懂本地仓库、远程仓库、提交和同步，不然后面很容易卡住。</p>
+                <ul class="meta-list">
+                  <li><code>add</code> / <code>commit</code></li>
+                  <li><code>push</code> / <code>pull</code></li>
+                  <li>分支基础</li>
+                </ul>
+              </article>
+              <article class="card soft">
+                <h3><a href="opencode-config.html">03 OpenCode 配置</a></h3>
+                <p>理解 <code>opencode.json</code> 和权限策略，知道什么操作为什么会被允许或拦截。</p>
+                <ul class="meta-list">
+                  <li><code>permission</code></li>
+                  <li><code>allow</code> / <code>ask</code> / <code>deny</code></li>
+                </ul>
+              </article>
+              <article class="card soft">
+                <h3><a href="tools.html">04 OpenCode 工具</a></h3>
+                <p>建立“找、读、搜、改”的动作映射，知道不同场景该用什么工具。</p>
+                <ul class="meta-list">
+                  <li><code>glob</code> 找文件</li>
+                  <li><code>read</code> 看文件</li>
+                  <li><code>grep</code> 搜内容</li>
+                </ul>
+              </article>
+              <article class="card soft">
+                <h3><a href="concepts.html">05 Agent 核心概念</a></h3>
+                <p>把 Agent、Context、Workflow、Chatflow、Agent Loop 串成一套最小认知框架。</p>
+                <ul class="meta-list">
+                  <li>概念关系</li>
+                  <li>常见误区</li>
+                  <li>和操作的连接</li>
+                </ul>
+              </article>
+              <article class="card soft">
+                <h3><a href="first-task.html">06 第一个最小任务</a></h3>
+                <p>把前面的知识都真正串起来，完成一次从找文件到提交变更的闭环。</p>
+                <ul class="meta-list">
+                  <li>最小任务路径</li>
+                  <li>工具串联</li>
+                  <li>Git 结合实操</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="section">
+            <div class="section-header">
+              <div>
+                <h2>按需求进入</h2>
+                <p>不是每个人都要从头看完，可以从当前问题直接进入。</p>
+              </div>
+            </div>
+            <div class="grid cards-2">
+              <article class="card">
+                <h3>我今天第一天上手</h3>
+                <div class="link-list">
+                  <a href="newcomer.html">先看新人起步</a>
+                  <a href="git-basics.html">补 Git 与 GitHub 基础</a>
+                  <a href="opencode-config.html">再看 OpenCode 配置</a>
+                </div>
+              </article>
+              <article class="card">
+                <h3>我分不清概念</h3>
+                <div class="link-list">
+                  <a href="concepts.html#agent">Agent 是什么</a>
+                  <a href="concepts.html#context">Context 是什么</a>
+                  <a href="concepts.html#workflow">Workflow 和 Chatflow 的区别</a>
+                </div>
+              </article>
+              <article class="card">
+                <h3>我只想先完成一次操作</h3>
+                <div class="link-list">
+                  <a href="tools.html">先看工具总览</a>
+                  <a href="first-task.html">直接进入最小任务</a>
+                </div>
+              </article>
+              <article class="card">
+                <h3>我想做成给别人看的资料</h3>
+                <ul class="check-list">
+                  <li>首页做导航，子页承接正文</li>
+                  <li>每页给出下一步和关联页</li>
+                  <li>优先先做最小可用路径</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>

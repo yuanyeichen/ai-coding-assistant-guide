@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>03 OpenCode 配置</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 03 OpenCode 配置</div>
+          <section class="info-panel">
+            <span class="eyebrow">03</span>
+            <h1 class="page-title">OpenCode 配置</h1>
+            <p>这一页负责让学习者看懂配置文件和权限策略，知道为什么某些操作会被允许、询问或拒绝。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>配置文件</h2>
+            <ul>
+              <li>配置文件：<code>opencode.json</code></li>
+              <li>Schema：<code>https://opencode.ai/config.json</code></li>
+            </ul>
+          </section>
+
+          <section class="info-panel">
+            <h2>permission 权限控制</h2>
+            <p><code>permission</code> 用于控制不同操作是否允许执行。</p>
+            <ul>
+              <li><code>allow</code>：直接允许</li>
+              <li><code>ask</code>：需要审批</li>
+              <li><code>deny</code>：禁止执行</li>
+            </ul>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>配置项</th><th>说明</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>permission.*</code></td><td>全局权限默认值</td></tr>
+                  <tr><td><code>permission.bash</code></td><td>Shell 命令权限</td></tr>
+                  <tr><td><code>permission.edit</code></td><td>文件编辑权限</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>继续阅读</h2>
+            <div class="link-list">
+              <a href="tools.html">04 OpenCode 工具</a>
+              <a href="first-task.html">06 第一个最小任务</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>

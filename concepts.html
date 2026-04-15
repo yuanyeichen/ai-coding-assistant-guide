@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>05 Agent 核心概念</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 05 Agent 核心概念</div>
+          <section class="info-panel">
+            <span class="eyebrow">05</span>
+            <h1 class="page-title">Agent 核心概念</h1>
+            <p>这一页把最容易混淆的几个词串起来，帮助学习者把概念和实际操作联系在一起。</p>
+          </section>
+
+          <section class="info-panel" id="agent">
+            <h2>Agent</h2>
+            <p>Agent 是能够理解任务、调用工具、执行动作并推进结果的 AI 系统。它不是单纯聊天窗口，而是任务执行者。</p>
+          </section>
+
+          <section class="info-panel" id="context">
+            <h2>Context</h2>
+            <p>Context 是 Agent 当前可用的信息总和，可以理解成它的工作记忆范围。上下文越明确，执行结果通常越稳定。</p>
+          </section>
+
+          <section class="info-panel" id="workflow">
+            <h2>Workflow 与 Chatflow</h2>
+            <p><code>Workflow</code> 更强调结构化、固定步骤和顺序；<code>Chatflow</code> 更强调多轮对话、上下文延续和交互推进。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>Agent Loop</h2>
+            <p>可以先把它理解成一个循环：思考、行动、观察、再调整。它解释的是 Agent 工作时怎样不断推进任务。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>一句话关系</h2>
+            <ul>
+              <li><code>Agent</code> 是执行者。</li>
+              <li><code>Context</code> 是它当前看到的信息。</li>
+              <li><code>Agent Loop</code> 是它工作的循环机制。</li>
+              <li><code>Workflow</code> 是结构化流程。</li>
+              <li><code>Chatflow</code> 是对话驱动流程。</li>
+            </ul>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>

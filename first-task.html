@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>06 第一个最小任务</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 06 第一个最小任务</div>
+          <section class="info-panel">
+            <span class="eyebrow">06</span>
+            <h1 class="page-title">第一个最小任务</h1>
+            <p>这一页把前面的配置、工具、概念和 Git 基础都串起来，模拟一个新人第一次真正完成任务的路径。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>任务目标</h2>
+            <ol>
+              <li>找到目标文件。</li>
+              <li>读取文件内容。</li>
+              <li>搜索关键词定位修改点。</li>
+              <li>做一次小修改。</li>
+              <li>查看变更。</li>
+              <li>完成一次提交。</li>
+            </ol>
+          </section>
+
+          <section class="info-panel">
+            <h2>推荐练习路径</h2>
+            <ul>
+              <li>用 <code>glob</code> 找文件。</li>
+              <li>用 <code>read</code> 理解文件作用。</li>
+              <li>用 <code>grep</code> 搜关键词。</li>
+              <li>用 <code>patch</code> 做增量修改。</li>
+              <li>用 Git 查看变更并提交。</li>
+            </ul>
+          </section>
+
+          <section class="info-panel">
+            <h2>你真正要学会的不是动作本身</h2>
+            <p>重点不是“照着点完”，而是知道每一步为什么这样做，以及它和前面的配置、工具、概念之间是什么关系。</p>
+            <div class="link-list">
+              <a href="tools.html">回看：04 OpenCode 工具</a>
+              <a href="concepts.html">回看：05 Agent 核心概念</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>

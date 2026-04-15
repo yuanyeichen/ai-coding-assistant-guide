@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>02 Git 与 GitHub 基础</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 02 Git 与 GitHub 基础</div>
+          <section class="info-panel">
+            <span class="eyebrow">02</span>
+            <h1 class="page-title">Git 与 GitHub 基础</h1>
+            <p>这一页负责建立最小版本管理认知，避免学习者在后续任务里看不懂仓库、提交、分支和远程同步。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>你至少要理解什么</h2>
+            <ul>
+              <li>Git 是代码进度记录系统，GitHub 是远程托管与协作平台。</li>
+              <li>本地仓库和远程仓库不是一回事。</li>
+              <li>为什么改动通常要先 <code>add</code> 再 <code>commit</code>。</li>
+              <li><code>push</code> 和 <code>pull</code> 分别对应向远程发送和从远程同步。</li>
+            </ul>
+          </section>
+
+          <section class="info-panel">
+            <h2>推荐资料</h2>
+            <p>建议先用一个更轻松的方式建立概念，再回来读工具和案例。</p>
+            <div class="link-list">
+              <a href="https://www.bilibili.com/video/BV1TyBmBGEWP/?share_source=copy_web&vd_source=f1eb09fbf91907a692e994e14fce61ec" target="_blank" rel="noreferrer">打开 Git 入门视频</a>
+              <a href="first-task.html">看完后进入：06 第一个最小任务</a>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>常见命令速览</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>命令</th><th>作用</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>git add .</code></td><td>添加所有更改</td></tr>
+                  <tr><td><code>git commit -m "msg"</code></td><td>提交当前变更</td></tr>
+                  <tr><td><code>git push origin &lt;branch&gt;</code></td><td>推送到远程分支</td></tr>
+                  <tr><td><code>git pull origin master</code></td><td>拉取远程更新</td></tr>
+                  <tr><td><code>git status</code></td><td>查看当前工作区状态</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>

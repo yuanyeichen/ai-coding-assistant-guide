@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04 OpenCode 工具</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <strong>AI Coding Assistant</strong>
+          <small>思源风格知识导航原型，首页负责分流，子页面承接具体内容。</small>
+        </div>
+        <div class="nav-group">
+          <p class="nav-title">导航</p>
+          <div class="nav-list">
+            <a class="nav-link" href="index.html">00 首页导航</a>
+            <a class="nav-link" href="newcomer.html">01 新人起步</a>
+            <a class="nav-link" href="git-basics.html">02 Git 与 GitHub 基础</a>
+            <a class="nav-link" href="opencode-config.html">03 OpenCode 配置</a>
+            <a class="nav-link" href="tools.html">04 OpenCode 工具</a>
+            <a class="nav-link" href="concepts.html">05 Agent 核心概念</a>
+            <a class="nav-link" href="first-task.html">06 第一个最小任务</a>
+          </div>
+        </div>
+      </aside>
+      <main class="main">
+        <div class="page page-shell">
+          <div class="breadcrumb">首页 / 04 OpenCode 工具</div>
+          <section class="info-panel">
+            <span class="eyebrow">04</span>
+            <h1 class="page-title">OpenCode 工具</h1>
+            <p>这一页帮助学习者把常见动作和工具对应起来，建立最基础的操作地图。</p>
+          </section>
+
+          <section class="info-panel">
+            <h2>新人先记住这几个</h2>
+            <div class="grid cards-2">
+              <article class="card soft">
+                <h3><code>glob</code></h3>
+                <p>按模式查找文件。你不知道文件在哪时，先用它。</p>
+              </article>
+              <article class="card soft">
+                <h3><code>read</code></h3>
+                <p>读取文件内容。找到文件后，用它理解内容。</p>
+              </article>
+              <article class="card soft">
+                <h3><code>grep</code></h3>
+                <p>搜索关键词。你知道要找什么但不知道在哪时最有用。</p>
+              </article>
+              <article class="card soft">
+                <h3><code>patch</code></h3>
+                <p>做增量修改。相比覆盖写入，更适合多数改动场景。</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="info-panel">
+            <h2>动作映射</h2>
+            <ul>
+              <li>找文件：<code>glob</code></li>
+              <li>读文件：<code>read</code></li>
+              <li>搜内容：<code>grep</code></li>
+              <li>改文件：<code>patch</code></li>
+            </ul>
+          </section>
+
+          <section class="info-panel">
+            <h2>继续阅读</h2>
+            <div class="link-list">
+              <a href="concepts.html">05 Agent 核心概念</a>
+              <a href="first-task.html">06 第一个最小任务</a>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+  </html>
