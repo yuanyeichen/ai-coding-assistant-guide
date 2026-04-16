@@ -164,8 +164,8 @@
                   </tr>
                   <tr>
                     <td><code>skill</code></td>
-                    <td>加载 <code>SKILL.md</code></td>
-                    <td>读取预定义技能说明</td>
+                    <td>加载 <code>SKILL.md</code> / 管理 skills</td>
+                    <td>读取预定义技能说明；配合 <code>npx skills add</code> 安装外部技能包</td>
                   </tr>
                   <tr>
                     <td><code>todowrite</code></td>
@@ -237,6 +237,37 @@
             <ul>
               <li><code>lsp</code> 需要 <code>OPENCODE_EXPERIMENTAL_LSP_TOOL=true</code> 或 <code>OPENCODE_EXPERIMENTAL=true</code>。</li>
               <li><code>websearch</code> 需要使用 OpenCode provider，或设置 <code>OPENCODE_ENABLE_EXA=1</code>。</li>
+            </ul>
+          </section>
+
+          <section class="info-panel">
+            <h2>实战：安装与管理外部 Skills</h2>
+            <p>Skills 是预定义的工作流或知识包，可以显著扩展 Agent 的能力。除了系统内置的 <code>skill</code> 工具读取本地 <code>SKILL.md</code> 外，还可以用 <code>npx skills add</code> 安装社区技能包。</p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>场景</th><th>命令</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>安装远程技能包</td>
+                    <td><code>npx skills add tavily-ai/skills -y</code></td>
+                  </tr>
+                  <tr>
+                    <td>安装本地技能包</td>
+                    <td><code>npx skills add ./superpowers -y</code></td>
+                  </tr>
+                  <tr>
+                    <td>非交互式安装（跳过提示）</td>
+                    <td>加上 <code>-y</code> 参数</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <ul>
+              <li><strong>网络前提</strong>：如果 <code>git clone</code> 超时，先确认 git 已配置代理（见 <a href="git-basics.html">Git 与 GitHub 基础</a>）。</li>
+              <li><strong>安装位置</strong>：skills 会被复制到 <code>~/.agents/skills/</code>，并对 OpenCode、Cline、Codex 等多个 agent 生效。</li>
+              <li><strong>安全提示</strong>：安装前可 review 技能内容，部分第三方技能可能被安全扫描标记为风险。</li>
             </ul>
           </section>
 
